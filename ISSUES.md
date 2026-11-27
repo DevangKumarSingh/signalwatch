@@ -26,4 +26,6 @@ Expected behavior: Given ordered booleans for a single endpoint (True means heal
 
 Reproduce with python3 -m unittest -v from the track directory. Inspect the failing incidents examples and trace one input through demo.py. Add one fresh boundary regression and demonstrate the corrected output.
 
+## Browser acceptance and original feature
 
+Add incident open and recovery actions to the timeline, and show the total and current open status. Verify the workflow with the browser starter and add one original feature. Record a normal case and an edge case with expected and observed results.
